@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:campfire"
+    },
+    {
+      "item": "minecraft:red_dye"
+    },
+    {
+      "item": "roblocraft:roblox_stud"
+    }
+  ],
+  "result": {
+    "id": "roblocraft:roblox_campfire",
+    "count": 1
+  }
+}

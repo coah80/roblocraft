@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    },
+    {
+      "item": "minecraft:coal"
+    },
+    {
+      "item": "roblocraft:roblox_stud"
+    }
+  ],
+  "result": {
+    "id": "roblocraft:hot_chocolate",
+    "count": 1
+  }
+}

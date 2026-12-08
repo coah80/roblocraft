@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "roblocraft:stud_block"
+    }
+  ],
+  "result": {
+    "id": "roblocraft:roblox_stud",
+    "count": 9
+  }
+}

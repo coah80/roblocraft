@@ -1,0 +1,9 @@
+local part = Instance.new("Part")
+part.Anchored = true
+part.Position = Vector3.new(0, 10, 0)
+local mesh = Instance.new("SpecialMesh")
+mesh.MeshType = Enum.MeshType.FileMesh
+mesh.MeshId = "RBXASSET://fonts/sword.mesh"
+mesh.TextureId = "rbxasset://textures/SwordTexture.png"
+mesh.Parent = part
+part.Parent = workspace

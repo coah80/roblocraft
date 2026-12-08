@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_chicken"
+    },
+    {
+      "item": "roblocraft:roblox_stud"
+    }
+  ],
+  "result": {
+    "id": "roblocraft:turkey_leg",
+    "count": 1
+  }
+}

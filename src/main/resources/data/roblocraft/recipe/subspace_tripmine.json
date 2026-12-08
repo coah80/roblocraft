@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minecraft:tnt"
+    },
+    {
+      "item": "minecraft:stone_pressure_plate"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "roblocraft:roblox_stud"
+    },
+    {
+      "item": "roblocraft:roblox_stud"
+    }
+  ],
+  "result": {
+    "id": "roblocraft:subspace_tripmine",
+    "count": 1
+  }
+}

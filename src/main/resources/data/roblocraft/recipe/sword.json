@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " O ",
+    " I ",
+    "ISI"
+  ],
+  "key": {
+    "O": {
+      "item": "roblocraft:roblox_stud"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "roblocraft:sword",
+    "count": 1
+  }
+}

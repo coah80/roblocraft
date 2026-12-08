@@ -1,0 +1,12 @@
+local part = Instance.new("Part", workspace)
+part.Anchored = true
+part.Position = Vector3.new(0, 190, 0)
+part.Size = Vector3.new(12, 12, 1)
+local decal = Instance.new("Decal", part)
+decal.Texture = "rbxassetid://7074764"
+decal.Face = Enum.NormalId.Front
+local texture = Instance.new("Texture", part)
+texture.Texture = decal.Texture
+texture.Face = Enum.NormalId.Back
+texture.StudsPerTileU = 4
+texture.StudsPerTileV = 4

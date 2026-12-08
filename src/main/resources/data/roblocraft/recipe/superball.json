@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " O ",
+    "BYB",
+    " B "
+  ],
+  "key": {
+    "O": {
+      "item": "roblocraft:roblox_stud"
+    },
+    "B": {
+      "item": "minecraft:slime_ball"
+    },
+    "Y": {
+      "item": "minecraft:red_dye"
+    }
+  },
+  "result": {
+    "id": "roblocraft:superball",
+    "count": 1
+  }
+}

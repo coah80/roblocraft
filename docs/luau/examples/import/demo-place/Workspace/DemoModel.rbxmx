@@ -1,0 +1,24 @@
+<roblox version="4">
+  <Item class="Model" referent="RBX0">
+    <Properties>
+      <string name="Name">DemoModel</string>
+    </Properties>
+    <Item class="Part" referent="RBX1">
+      <Properties>
+        <string name="Name">Ground</string>
+        <Vector3 name="Position"><X>0</X><Y>1</Y><Z>0</Z></Vector3>
+        <Vector3 name="Size"><X>8</X><Y>1</Y><Z>8</Z></Vector3>
+        <Color3 name="Color"><R>0.2</R><G>0.6</G><B>0.4</B></Color3>
+        <bool name="Anchored">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Script" referent="RBX2">
+      <Properties>
+        <string name="Name">ModelScript</string>
+        <ProtectedString name="Source">print(&quot;import demo: model script ran&quot;)</ProtectedString>
+        <bool name="Disabled">false</bool>
+        <token name="RunContext">0</token>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>

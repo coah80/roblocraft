@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "roblocraft:stud_block"
+      }
+    },
+    "has_roblox_stud": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "roblocraft:roblox_stud"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_roblox_stud"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roblocraft:stud_block"
+    ]
+  }
+}

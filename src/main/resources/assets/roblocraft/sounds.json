@@ -1,0 +1,406 @@
+{
+  "action_falling": {
+    "sounds": [
+      {
+        "name": "roblocraft:action_falling",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "action_footsteps_plastic": {
+    "sounds": [
+      {
+        "name": "roblocraft:action_footsteps_plastic",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "action_get_up": {
+    "sounds": [
+      {
+        "name": "roblocraft:action_get_up",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "action_jump": {
+    "sounds": [
+      {
+        "name": "roblocraft:action_jump",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "action_jump_land": {
+    "sounds": [
+      {
+        "name": "roblocraft:action_jump_land",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "action_swim": {
+    "sounds": [
+      {
+        "name": "roblocraft:action_swim",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "bfsl-minifigfoots1": {
+    "sounds": [
+      {
+        "name": "roblocraft:bfsl-minifigfoots1",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "bfsl-minifigfoots2": {
+    "sounds": [
+      {
+        "name": "roblocraft:bfsl-minifigfoots2",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "button": {
+    "sounds": [
+      {
+        "name": "roblocraft:button",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "hit": {
+    "sounds": [
+      {
+        "name": "roblocraft:hit",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "impact_bodyfall": {
+    "sounds": [
+      {
+        "name": "roblocraft:impact_bodyfall",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "impact_water": {
+    "sounds": [
+      {
+        "name": "roblocraft:impact_water",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "splat": {
+    "sounds": [
+      {
+        "name": "roblocraft:splat",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "swoosh": {
+    "sounds": [
+      {
+        "name": "roblocraft:swoosh",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "swordlunge": {
+    "sounds": [
+      {
+        "name": "roblocraft:swordlunge",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "swordslash": {
+    "sounds": [
+      {
+        "name": "roblocraft:swordslash",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "unsheath": {
+    "sounds": [
+      {
+        "name": "roblocraft:unsheath",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "uuhhh": {
+    "sounds": [
+      {
+        "name": "roblocraft:uuhhh",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "gear.swordlunge": {
+    "sounds": [
+      "roblocraft:gear/swordlunge"
+    ]
+  },
+  "gear.swordslash": {
+    "sounds": [
+      "roblocraft:gear/swordslash"
+    ]
+  },
+  "gear.unsheath": {
+    "sounds": [
+      "roblocraft:gear/unsheath"
+    ]
+  },
+  "gear.collide": {
+    "sounds": [
+      "roblocraft:gear/collide"
+    ]
+  },
+  "gear.rocket_whoosh_01": {
+    "sounds": [
+      "roblocraft:gear/rocket_whoosh_01"
+    ]
+  },
+  "gear.rubber_band_sling_shot": {
+    "sounds": [
+      "roblocraft:gear/rubber_band_sling_shot"
+    ]
+  },
+  "gear.short_spring_sound": {
+    "sounds": [
+      "roblocraft:gear/short_spring_sound"
+    ]
+  },
+  "gear.paintball": {
+    "sounds": [
+      "roblocraft:gear/paintball"
+    ]
+  },
+  "gear.bass": {
+    "sounds": [
+      "roblocraft:gear/bass"
+    ]
+  },
+  "gear.clickfast": {
+    "sounds": [
+      "roblocraft:gear/clickfast"
+    ]
+  },
+  "gear.rocket_shot": {
+    "sounds": [
+      "roblocraft:gear/rocket_shot"
+    ]
+  },
+  "gear.electronicpingshort": {
+    "sounds": [
+      "roblocraft:gear/electronicpingshort"
+    ]
+  },
+  "gear.gravity_coil_16619553": {
+    "sounds": [
+      "roblocraft:gear/gravity_coil_16619553"
+    ]
+  },
+  "gear.speed_coil_99173388": {
+    "sounds": [
+      "roblocraft:gear/speed_coil_99173388"
+    ]
+  },
+  "gear.fuse_bomb_11565378": {
+    "sounds": [
+      "roblocraft:gear/fuse_bomb_11565378"
+    ]
+  },
+  "gear.dance_potion_27808972": {
+    "sounds": [
+      "roblocraft:gear/dance_potion_27808972"
+    ]
+  },
+  "gear.dance_potion_27809960": {
+    "sounds": [
+      "roblocraft:gear/dance_potion_27809960"
+    ]
+  },
+  "gear.subspace_tripmine_11956590": {
+    "sounds": [
+      "roblocraft:gear/subspace_tripmine_11956590"
+    ]
+  },
+  "gear.subspace_tripmine_11984254": {
+    "sounds": [
+      "roblocraft:gear/subspace_tripmine_11984254"
+    ]
+  },
+  "gear.subspace_tripmine_11984351": {
+    "sounds": [
+      "roblocraft:gear/subspace_tripmine_11984351"
+    ]
+  },
+  "gear.darkheart_12222208": {
+    "sounds": [
+      "roblocraft:gear/darkheart_12222208"
+    ]
+  },
+  "gear.darkheart_12222216": {
+    "sounds": [
+      "roblocraft:gear/darkheart_12222216"
+    ]
+  },
+  "gear.darkheart_12222225": {
+    "sounds": [
+      "roblocraft:gear/darkheart_12222225"
+    ]
+  },
+  "gear.illumina_12222208": {
+    "sounds": [
+      "roblocraft:gear/illumina_12222208"
+    ]
+  },
+  "gear.illumina_12222216": {
+    "sounds": [
+      "roblocraft:gear/illumina_12222216"
+    ]
+  },
+  "gear.illumina_12222225": {
+    "sounds": [
+      "roblocraft:gear/illumina_12222225"
+    ]
+  },
+  "gear.venomshank_12222208": {
+    "sounds": [
+      "roblocraft:gear/venomshank_12222208"
+    ]
+  },
+  "gear.venomshank_12222216": {
+    "sounds": [
+      "roblocraft:gear/venomshank_12222216"
+    ]
+  },
+  "gear.venomshank_12222225": {
+    "sounds": [
+      "roblocraft:gear/venomshank_12222225"
+    ]
+  },
+  "gear.hyperlaser_gun_130113322": {
+    "sounds": [
+      "roblocraft:gear/hyperlaser_gun_130113322"
+    ]
+  },
+  "gear.hyperlaser_gun_130113370": {
+    "sounds": [
+      "roblocraft:gear/hyperlaser_gun_130113370"
+    ]
+  },
+  "gear.hyperlaser_gun_130113415": {
+    "sounds": [
+      "roblocraft:gear/hyperlaser_gun_130113415"
+    ]
+  },
+  "gear.grapple_hook_13510737": {
+    "sounds": [
+      "roblocraft:gear/grapple_hook_13510737"
+    ]
+  },
+  "gear.grapple_hook_16211030": {
+    "sounds": [
+      "roblocraft:gear/grapple_hook_16211030"
+    ]
+  },
+  "gear.grapple_hook_16211041": {
+    "sounds": [
+      "roblocraft:gear/grapple_hook_16211041"
+    ]
+  },
+  "gear.bloxy_cola_10721950": {
+    "sounds": [
+      "roblocraft:gear/bloxy_cola_10721950"
+    ]
+  },
+  "gear.bloxy_cola_10722059": {
+    "sounds": [
+      "roblocraft:gear/bloxy_cola_10722059"
+    ]
+  },
+  "gear.pizza_22593428": {
+    "sounds": [
+      "roblocraft:gear/pizza_22593428"
+    ]
+  },
+  "gear.pizza_22593942": {
+    "sounds": [
+      "roblocraft:gear/pizza_22593942"
+    ]
+  },
+  "gear.witches_brew_10721950": {
+    "sounds": [
+      "roblocraft:gear/witches_brew_10721950"
+    ]
+  },
+  "gear.witches_brew_10722059": {
+    "sounds": [
+      "roblocraft:gear/witches_brew_10722059"
+    ]
+  },
+  "gear.turkey_leg_13076573": {
+    "sounds": [
+      "roblocraft:gear/turkey_leg_13076573"
+    ]
+  },
+  "gear.turkey_leg_13075805": {
+    "sounds": [
+      "roblocraft:gear/turkey_leg_13075805"
+    ]
+  },
+  "gear.taco_15174422": {
+    "sounds": [
+      "roblocraft:gear/taco_15174422"
+    ]
+  },
+  "gear.taco_15047813": {
+    "sounds": [
+      "roblocraft:gear/taco_15047813"
+    ]
+  },
+  "gear.cake_16213987": {
+    "sounds": [
+      "roblocraft:gear/cake_16213987"
+    ]
+  },
+  "gear.cheezburger_16647570": {
+    "sounds": [
+      "roblocraft:gear/cheezburger_16647570"
+    ]
+  },
+  "gear.cheezburger_16647579": {
+    "sounds": [
+      "roblocraft:gear/cheezburger_16647579"
+    ]
+  },
+  "gear.chocolate_milk_21391849": {
+    "sounds": [
+      "roblocraft:gear/chocolate_milk_21391849"
+    ]
+  },
+  "gear.chocolate_milk_21391806": {
+    "sounds": [
+      "roblocraft:gear/chocolate_milk_21391806"
+    ]
+  },
+  "gear.hot_chocolate_10722059": {
+    "sounds": [
+      "roblocraft:gear/hot_chocolate_10722059"
+    ]
+  },
+  "gear.ice_cream_57723734": {
+    "sounds": [
+      "roblocraft:gear/ice_cream_57723734"
+    ]
+  }
+}

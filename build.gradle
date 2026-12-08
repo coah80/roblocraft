@@ -1,0 +1,185 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories { mavenCentral(); maven { url 'https://maven.terraformersmc.com/releases/' } }
+
+configurations { fxShade }
+
+def localSettings = new Properties()
+if (file('local.properties').exists()) file('local.properties').withInputStream { localSettings.load(it) }
+def prismModsPath = localSettings.getProperty('prismMods') ?: System.getenv('ROBLOCRAFT_PRISM_MODS')
+def shaderRuntime = ['iris-fabric-1.8.14-beta.1+mc1.21.1.jar', 'sodium-fabric-0.8.13+mc1.21.1.jar'].collect { name ->
+    def source = prismModsPath ? new File(prismModsPath, name) : null
+    if (source == null || !source.exists()) return null
+    def target = layout.buildDirectory.file("dev-shader-mods/${name}").get().asFile
+    if (!target.exists() || target.lastModified() < source.lastModified()) {
+        target.parentFile.mkdirs()
+        new java.util.zip.ZipFile(source).withCloseable { zip ->
+            new java.util.zip.ZipOutputStream(new FileOutputStream(target)).withCloseable { output ->
+                zip.entries().each { entry ->
+                    output.putNextEntry(new java.util.zip.ZipEntry(entry.name))
+                    byte[] data = zip.getInputStream(entry).withCloseable { it.readAllBytes() }
+                    if (entry.name == 'META-INF/MANIFEST.MF') data = new String(data, 'UTF-8').replaceAll('(?m)^Fabric-Loom-Version:[^\n]*\n', '').getBytes('UTF-8')
+                    output.write(data)
+                    output.closeEntry()
+                }
+            }
+        }
+    }
+    target
+}.findAll { it != null }
+
+if (shaderRuntime.isEmpty()) logger.warn('Iris and Sodium are not on the dev classpath: set prismMods in local.properties or ROBLOCRAFT_PRISM_MODS to the Prism mods folder so runClient can use shaders.')
+
+def irisLibraries = []
+if (!shaderRuntime.isEmpty()) new java.util.zip.ZipFile(shaderRuntime[0]).withCloseable { zip ->
+    zip.entries().each { entry ->
+        if (entry.name.startsWith('META-INF/jars/') && entry.name.endsWith('.jar') && !entry.name.contains('/fabric-')) {
+            def library = new File(shaderRuntime[0].parentFile, entry.name.tokenize('/').last())
+            if (!library.exists() || library.lastModified() < shaderRuntime[0].lastModified()) library.bytes = zip.getInputStream(entry).withCloseable { it.readAllBytes() }
+            irisLibraries.add(library)
+        }
+    }
+}
+
+dependencies {
+    implementation 'fr.delthas:javamp3:1.0.1'
+    fxShade 'fr.delthas:javamp3:1.0.1'
+    implementation include('com.openize:drako:26.3.0')
+    implementation include('io.airlift:aircompressor:0.27')
+    modCompileOnly 'com.terraformersmc:modmenu:11.0.3'
+    modLocalRuntime 'com.terraformersmc:modmenu:11.0.3'
+    modLocalRuntime files(shaderRuntime)
+    runtimeOnly files(irisLibraries)
+    testImplementation "org.junit.jupiter:junit-jupiter:5.11.4"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher"
+    testImplementation "net.fabricmc:fabric-loader-junit:${project.loader_version}"
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+tasks.named('jar') { from { configurations.fxShade.collect { zipTree(it) } }; exclude 'META-INF/maven/fr.delthas/**' }
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand version: project.version
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
+
+def prismMods = prismModsPath ? file(prismModsPath) : layout.buildDirectory.dir('unconfigured-prism').get().asFile
+
+tasks.register('installToPrism', Copy) {
+    onlyIf { prismModsPath != null && !prismModsPath.isBlank() }
+    dependsOn tasks.named('remapJar')
+    from tasks.named('remapJar').flatMap { it.archiveFile }
+    into prismMods
+    doFirst {
+        delete fileTree(prismMods) { include 'roblocraft-*.jar' }
+    }
+}
+
+test { useJUnitPlatform() }
+tasks.named('build') { dependsOn tasks.named('test') }
+tasks.register('physicsEvidence', JavaExec) {
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.roblocraft.physics.PhysicsEvidence'
+    args project.findProperty('evidenceMode') ?: 'before'
+    if (project.hasProperty('physicsWorkers')) systemProperty 'roblocraft.physics.workers', project.property('physicsWorkers')
+}
+loom {
+    runs {
+        client {
+            vmArg '-Xms1G'
+            vmArg '-Xmx2G'
+            if (project.hasProperty('ctxLive')) vmArg '-Droblocraft.ctxcapture.live=true'
+            if (project.hasProperty('shaderRepro')) vmArg '-Droblocraft.shaderRepro=' + project.property('shaderRepro')
+            if (project.hasProperty('autotestGear')) vmArg '-Droblocraft.autotest.gear=' + project.property('autotestGear')
+            if (project.hasProperty('physicsTrace')) vmArg '-Droblocraft.physics.trace=true'
+            if (project.hasProperty('partBench')) vmArg '-Droblocraft.partbench=' + project.property('partBench')
+            if (project.hasProperty('partBenchOut')) vmArg '-Droblocraft.partbench.out=' + project.property('partBenchOut')
+            if (project.hasProperty('partBenchKeep')) vmArg '-Droblocraft.partbench.keep=true'
+            if (project.hasProperty('physicsWorkers')) vmArg '-Droblocraft.physics.workers=' + project.property('physicsWorkers')
+            if (project.hasProperty('partsPerf')) vmArg '-Droblocraft.partsPerf=' + project.property('partsPerf')
+            if (project.hasProperty('physicsProfile')) vmArg '-XX:StartFlightRecording=filename=physics-profile.jfr,settings=profile,dumponexit=true'
+            if (project.hasProperty('autotest')) {
+                vmArg '-Droblocraft.autotest=true'
+                vmArg '-Droblocraft.autotest.runId=' + (project.findProperty('autotestRunId') ?: UUID.randomUUID().toString())
+            }
+            if (project.hasProperty('manualAvatarLive')) vmArg '-Droblocraft.avatar.manualLive=true'
+            if (project.hasProperty('realDensity')) vmArg '-Droblocraft.autotest.realDensity=true'
+            if (project.hasProperty('autotestScenario')) vmArg '-Droblocraft.autotest.scenario=' + project.property('autotestScenario')
+            if (project.hasProperty('devUsername')) programArgs '--username', project.property('devUsername')
+            if (project.hasProperty('loadcaptureSize')) vmArg '-Droblocraft.loadcapture.size=' + project.property('loadcaptureSize')
+            if (project.hasProperty('mpControl')) vmArg '-Droblocraft.mp.control=' + project.property('mpControl')
+            if (project.hasProperty('quickPlay')) programArgs '--quickPlaySingleplayer', project.property('quickPlay')
+        }
+        server {
+            runDir 'run-server'
+            if (project.hasProperty('physicsTrace')) vmArg '-Droblocraft.physics.trace=true'
+            if (project.hasProperty('physicsWorkers')) vmArg '-Droblocraft.physics.workers=' + project.property('physicsWorkers')
+            if (project.hasProperty('partBench')) vmArg '-Droblocraft.partbench=' + project.property('partBench')
+            if (project.hasProperty('partBenchOut')) vmArg '-Droblocraft.partbench.out=' + project.property('partBenchOut')
+            if (project.hasProperty('partBenchSeconds')) vmArg '-Droblocraft.partbench.maxSeconds=' + project.property('partBenchSeconds')
+            if (project.hasProperty('physicsProfile')) vmArg '-XX:StartFlightRecording=filename=' + project.property('physicsProfile') + ',settings=profile,dumponexit=true'
+        }
+    }
+}
+
+def sourceSansResources = layout.buildDirectory.dir('generated/sourceSans')
+sourceSets.main.resources.srcDir(sourceSansResources)
+tasks.register('generateSourceSansFonts') {
+    outputs.dir(sourceSansResources)
+    doLast {
+        def fonts = sourceSansResources.get().dir('assets/roblocraft/font').asFile
+        fonts.mkdirs()
+        ['regular', 'bold', 'light', 'semibold'].each { weight ->
+            (1..100).each { size ->
+                def provider = [type: 'ttf', file: "roblocraft:sourcesans_${weight}.ttf",
+                                shift: [0, 0], size: (size + 1) * 1000.0 / 1257, oversample: 1]
+                new File(fonts, "sourcesans_${weight}_${size}.json").text =
+                    groovy.json.JsonOutput.toJson([providers: [provider]]) + '\n'
+                def exact = [type: 'ttf', file: "roblocraft:sourcepro_${weight}.ttf",
+                             shift: [0, 0], size: (size + 1) * 1000.0 / 1257, oversample: 1]
+                new File(fonts, "sourcepro_${weight}_${size}.json").text =
+                    groovy.json.JsonOutput.toJson([providers: [exact]]) + '\n'
+            }
+        }
+        ['regular', 'medium', 'bold'].each { weight ->
+            (9..60).each { size ->
+                def provider = [type: 'ttf', file: "roblocraft:buildersans_${weight}.otf",
+                                shift: [0, 0], size: (size + 1) * 1000.0 / 1260, oversample: 1]
+                new File(fonts, "buildersans_${weight}_${size}.json").text =
+                    groovy.json.JsonOutput.toJson([providers: [provider]]) + '\n'
+            }
+        }
+        (9..60).each { size ->
+            def provider = [type: 'ttf', file: "roblocraft:montserrat_medium.ttf",
+                            shift: [0, 0], size: (size + 1) * 1000.0 / 1219, oversample: 1]
+            new File(fonts, "montserrat_medium_${size}.json").text =
+                groovy.json.JsonOutput.toJson([providers: [provider]]) + '\n'
+        }
+    }
+}
+tasks.named('processResources') { dependsOn tasks.named('generateSourceSansFonts') }
+tasks.named('sourcesJar') { dependsOn tasks.named('generateSourceSansFonts') }

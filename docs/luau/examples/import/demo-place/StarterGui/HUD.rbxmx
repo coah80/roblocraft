@@ -1,0 +1,14 @@
+<roblox version="4">
+  <Item class="ScreenGui" referent="RBX0">
+    <Properties>
+      <string name="Name">HUD</string>
+    </Properties>
+    <Item class="LocalScript" referent="RBX1">
+      <Properties>
+        <string name="Name">Init</string>
+        <ProtectedString name="Source">print(&quot;import demo: client script ran&quot;)</ProtectedString>
+        <token name="RunContext">2</token>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>

@@ -1,0 +1,5 @@
+local chat = game:GetService("TextChatService")
+local channel = chat:WaitForChild("TextChannels"):WaitForChild("RBXGeneral")
+print(chat.ChatVersion.Name, chat.ChatWindowConfiguration.ClassName, chat.BubbleChatConfiguration.ClassName)
+local message = channel:DisplaySystemMessage("textchat-ready", "example")
+print(message.Text, message.Metadata)

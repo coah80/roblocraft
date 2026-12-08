@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " II",
+    " II",
+    "SO "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "O": {
+      "item": "roblocraft:roblox_stud"
+    }
+  },
+  "result": {
+    "id": "roblocraft:trowel",
+    "count": 1
+  }
+}

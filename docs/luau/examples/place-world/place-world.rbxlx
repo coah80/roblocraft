@@ -1,0 +1,221 @@
+<roblox version="4">
+  <Item class="Workspace" referent="RBX0">
+    <Properties>
+      <string name="Name">Workspace</string>
+      <float name="Gravity">150</float>
+    </Properties>
+    <Item class="Part" referent="RBX1">
+      <Properties>
+        <string name="Name">Baseplate</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>-0.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>512</X><Y>1</Y><Z>512</Z></Vector3>
+        <Color3uint8 name="Color3uint8">9286495</Color3uint8>
+        <token name="Material">1280</token>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="RBX2">
+      <Properties>
+        <string name="Name">SpawnRed</string>
+        <bool name="Anchored">true</bool>
+        <bool name="Neutral">false</bool>
+        <CoordinateFrame name="CFrame"><X>24</X><Y>1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3>
+        <BrickColor name="TeamColor">21</BrickColor>
+        <Color3uint8 name="Color3uint8">12855324</Color3uint8>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="RBX3">
+      <Properties>
+        <string name="Name">SpawnBlue</string>
+        <bool name="Anchored">true</bool>
+        <bool name="Neutral">false</bool>
+        <CoordinateFrame name="CFrame"><X>-24</X><Y>1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+        <Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3>
+        <BrickColor name="TeamColor">23</BrickColor>
+        <Color3uint8 name="Color3uint8">879020</Color3uint8>
+      </Properties>
+    </Item>
+    <Item class="Model" referent="RBX4">
+      <Properties>
+        <string name="Name">Obby</string>
+      </Properties>
+      <Item class="Part" referent="RBX5">
+        <Properties>
+          <string name="Name">Step1</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame"><X>10</X><Y>2</Y><Z>-14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+          <Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3>
+          <Color3uint8 name="Color3uint8">16108848</Color3uint8>
+          <token name="Material">272</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX6">
+        <Properties>
+          <string name="Name">Step2</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame"><X>18</X><Y>3.5</Y><Z>-14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+          <Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3>
+          <Color3uint8 name="Color3uint8">16108848</Color3uint8>
+          <token name="Material">272</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX7">
+        <Properties>
+          <string name="Name">Step3</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame"><X>26</X><Y>5</Y><Z>-14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+          <Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3>
+          <Color3uint8 name="Color3uint8">16108848</Color3uint8>
+          <token name="Material">272</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX8">
+        <Properties>
+          <string name="Name">Step4</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame"><X>34</X><Y>6.5</Y><Z>-14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+          <Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3>
+          <Color3uint8 name="Color3uint8">16108848</Color3uint8>
+          <token name="Material">272</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX9">
+        <Properties>
+          <string name="Name">Step5</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame"><X>42</X><Y>8</Y><Z>-14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+          <Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3>
+          <Color3uint8 name="Color3uint8">16108848</Color3uint8>
+          <token name="Material">272</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX10">
+        <Properties>
+          <string name="Name">KillBrick</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame"><X>52</X><Y>1.5</Y><Z>-14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+          <Vector3 name="size"><X>8</X><Y>1</Y><Z>8</Z></Vector3>
+          <Color3uint8 name="Color3uint8">16734553</Color3uint8>
+          <token name="Material">288</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX11">
+        <Properties>
+          <string name="Name">MovingPlatform</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame"><X>64</X><Y>8</Y><Z>-14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+          <Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3>
+          <Color3uint8 name="Color3uint8">307180</Color3uint8>
+          <token name="Material">288</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX12">
+        <Properties>
+          <string name="Name">Goal</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame"><X>80</X><Y>10</Y><Z>-14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+          <Vector3 name="size"><X>8</X><Y>2</Y><Z>8</Z></Vector3>
+          <Color3uint8 name="Color3uint8">4953931</Color3uint8>
+          <token name="Material">288</token>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Terrain" referent="RBX13">
+      <Properties>
+        <string name="Name">Terrain</string>
+        <bool name="Anchored">true</bool>
+        <BinaryString name="SmoothGrid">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/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4B/AP//AP//AP//Af//gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gJ/GgAuAE8aAC4ATxoALgP+A/4D/gLPGgAuAE8aAC4ATxoALgBMAAAAAAAAAAAAAAAGA/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gN9CF4AeQmBCL4AdQnlCR4AdQmBCL4AdQheA/4D/gP+AXkJ5QkeAHQJCyEJggByCAUKtQheAG4IBQshCL4AbggFCrUIXgBsCQshCYIAcQnlCR4D/gP+A/4AdQnlCR4AdggFCk4AcggJCeYAbggJCyIAbggJC40IXgBqCAkLIgBuCAkJ5gBuCAUKTgBxCeUJHgP+A/4DdQheAHgJCyEJggByCAkJ5gBuCA0IvgBqCA0J5gBqCA0KTgBqCA0J5gBqCA0IvgBqCAkJ5gBsCQshCYIAcQheA/4D/gD7GgAuAE8aAC4ATxoALgBPGgAuAE8aAC4ATggFCrcaACIATggJCyMaAB4ATggPGgAeAE4IDQsjGgAaAE4IDQuPGgAaAE4IDQsjGgAaAE4IDxoAHgBOCAkLIxoAHgBOCAUKtxoAIgBPGgAuAE8aAC4ATxoALgBPGgAuAE8aAC4ATxoALgBPGgAuAE8aAC4D/gFPGgAuAE8aABsaAAIDGgACAxoAAgMaAAIBGgIATxoAGxoAAgMaAAIDGgACAxoAAgEaAgBPGgAbGgACAxoAAgMaAAIDGgACARoCAE8aABsaAAIDGgACAxoAAgMaAAIBGgIATggFCyMaAA8aAAIDGgACAxoAAgMaAAIBGgIATggJC48aAAsaAAIDGgACAxoAAgMaAAIBGgIATggNCk8aAAcaAAIDGgACAxoAAgMaAAIBGgIATggNC48aAAcaAAIDGgACAxoAAgMaAAIBGgIATggTGgAHGgACAxoAAgMaAAIDGgACARoCAE4IDQuPGgAHGgACAxoAAgMaAAIDGgACARoCAE4IDQpPGgAHGgACAxoAAgMaAAIDGgACARoCAE4ICQuPGgALGgACAxoAAgMaAAIDGgACARoCAE4IBQsjGgAPGgACAxoAAgMaAAIDGgACARoCAE8aABsaAAIDGgACAxoAAgMaAAIBGgIATxoAGxoAAgMaAAIDGgACAxoAAgEaAgBPGgAbGgACAxoAAgMaAAIDGgACARoCAE8aABsaAAIDGgACAxoAAgMaAAIBGgIATxoALgBPGgAuAE8aAC4ATxoALgP+AUwAAAAAAAAAAAAABAIAmwYADgBvBgAOAG8GAA4AUQmBCL4AEwYADgBSCAUKtQheAAsGAA4AUggJCyIACwYADgBSCA0J5gAHBgAOAFIIDQsiAAcGAA4AUggNC44ABwYADgBSCA0LIgAHBgAOAFIIDQnmAAcGAA4AUggJCyIACwYADgBSCAUKtQheAAsGAA4AUQmBCL4AEwYADgBvBgAOAG8GAA4AbwYADgP+A/4BUQheAHgJCyEJggByCAkJ5gBuCA0IvgBqCA0J5gBqCA0KTgBqCA0J5gBqCA0IvgBqCAkJ5gBsCQshCYIAcQheA/4D/gN5CeUJHgB2CAUKTgByCAkJ5gBuCAkLIgBuCAkLjQheAGoICQsiAG4ICQnmAG4IBQpOAHEJ5QkeA/4D/gP+AHUJ5QkeAHQJCyEJggByCAUKtQheAG4IBQshCL4AbggFCrUIXgBsCQshCYIAcQnlCR4D/gP+A/4BdQheAHkJgQi+AHUJ5QkeAHUJgQi+AHUIXgP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4D/gP+A/4Ce</BinaryString>
+        <Color3 name="WaterColor"><R>0.047</R><G>0.329</G><B>0.36</B></Color3>
+        <float name="WaterTransparency">0.3</float>
+        <float name="WaterReflectance">1</float>
+        <float name="WaterWaveSize">0.15</float>
+        <float name="WaterWaveSpeed">10</float>
+        <bool name="Decoration">true</bool>
+        <float name="GrassLength">0.7</float>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="Lighting" referent="RBX14">
+    <Properties>
+      <string name="Name">Lighting</string>
+      <float name="ClockTime">18.5</float>
+      <Color3 name="Ambient"><R>0.35</R><G>0.2</G><B>0.25</B></Color3>
+      <Color3 name="OutdoorAmbient"><R>0.45</R><G>0.3</G><B>0.35</B></Color3>
+    </Properties>
+  </Item>
+  <Item class="ServerScriptService" referent="RBX15">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+    </Properties>
+    <Item class="Script" referent="RBX16">
+      <Properties>
+        <string name="Name">Obby</string>
+        <bool name="Disabled">false</bool>
+        <ProtectedString name="Source">local obby = workspace:WaitForChild(&quot;Obby&quot;)
+local kill = obby:WaitForChild(&quot;KillBrick&quot;)
+kill.Touched:Connect(function(hit)
+    local humanoid = hit.Parent and hit.Parent:FindFirstChildOfClass(&quot;Humanoid&quot;)
+    if humanoid then humanoid.Health = 0 end
+end)
+local platform = obby:WaitForChild(&quot;MovingPlatform&quot;)
+local base = platform.CFrame
+local t = 0
+game:GetService(&quot;RunService&quot;).Heartbeat:Connect(function(dt)
+    t += dt
+    platform.CFrame = base + Vector3.new(0, math.sin(t) * 3, 0)
+end)
+</ProtectedString>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="StarterGui" referent="RBX17">
+    <Properties>
+      <string name="Name">StarterGui</string>
+    </Properties>
+    <Item class="ScreenGui" referent="RBX18">
+      <Properties>
+        <string name="Name">Hud</string>
+        <bool name="ResetOnSpawn">false</bool>
+      </Properties>
+      <Item class="TextLabel" referent="RBX19">
+        <Properties>
+          <string name="Name">Objective</string>
+          <string name="Text">Reach the goal pad. The hill holds the prize.</string>
+          <UDim2 name="Size"><XS>0.4</XS><XO>0</XO><YS>0.08</YS><YO>0</YO></UDim2>
+          <UDim2 name="Position"><XS>0.3</XS><XO>0</XO><YS>0.02</YS><YO>0</YO></UDim2>
+          <Color3 name="BackgroundColor3"><R>0.1</R><G>0.1</G><B>0.1</B></Color3>
+          <Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="Teams" referent="RBX20">
+    <Properties>
+      <string name="Name">Teams</string>
+    </Properties>
+    <Item class="Team" referent="RBX21">
+      <Properties>
+        <string name="Name">Red</string>
+        <BrickColor name="TeamColor">21</BrickColor>
+        <bool name="AutoAssignable">false</bool>
+      </Properties>
+    </Item>
+    <Item class="Team" referent="RBX22">
+      <Properties>
+        <string name="Name">Blue</string>
+        <BrickColor name="TeamColor">23</BrickColor>
+        <bool name="AutoAssignable">false</bool>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>

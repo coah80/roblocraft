@@ -1,0 +1,5 @@
+local channel = game:GetService("TextChatService"):WaitForChild("TextChannels"):WaitForChild("RBXGeneral")
+local ok, err = pcall(function()
+	channel:DisplaySystemMessage("server")
+end)
+print(ok, err)

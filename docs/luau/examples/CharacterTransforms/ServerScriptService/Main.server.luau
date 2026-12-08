@@ -1,0 +1,6 @@
+local Players = game:GetService("Players")
+local player = Players:GetPlayers()[1] or Players.PlayerAdded:Wait()
+local character = player.Character or player.CharacterAdded:Wait()
+character:PivotTo(character:GetPivot() * CFrame.Angles(0, math.pi / 2, 0))
+player.CharacterRemoving:Connect(function(old) print("removed", old) end)
+player.CharacterAdded:Connect(function(new) print("added", new) end)

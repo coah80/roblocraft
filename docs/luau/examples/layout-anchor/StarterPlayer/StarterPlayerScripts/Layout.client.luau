@@ -1,0 +1,12 @@
+local screen = Instance.new("ScreenGui")
+screen.Parent = game.Players.LocalPlayer.PlayerGui
+local holder = Instance.new("Frame")
+holder.Size = UDim2.fromOffset(300, 200)
+holder.Parent = screen
+local layout = Instance.new("UIListLayout")
+layout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+layout.Parent = holder
+local child = Instance.new("Frame")
+child.Size = UDim2.fromOffset(100, 40)
+child.AnchorPoint = Vector2.new(0.95, 0.5)
+child.Parent = holder

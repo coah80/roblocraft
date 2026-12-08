@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "roblocraft:gear",
+    "roblocraft:explosion",
+    "roblocraft:reset"
+  ]
+}

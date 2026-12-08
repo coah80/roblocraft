@@ -1,0 +1,5 @@
+local Players = game:GetService("Players")
+local player = Players:GetPlayers()[1] or Players.PlayerAdded:Wait()
+print(player.UserId, player.AccountAge)
+print(player:IsInGroup(1), player:GetRankInGroup(1), player:GetRoleInGroup(1))
+print(player:IsFriendsWith(1))

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "roblocraft:roblox_stud"
+    }
+  },
+  "result": {
+    "id": "roblocraft:stud_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IT ",
+    "SIO",
+    "S  "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "T": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "S": {
+      "item": "minecraft:string"
+    },
+    "O": {
+      "item": "roblocraft:roblox_stud"
+    }
+  },
+  "result": {
+    "id": "roblocraft:grapple_hook",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minecraft:tnt"
+    },
+    {
+      "item": "minecraft:clock"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "roblocraft:roblox_stud"
+    },
+    {
+      "item": "roblocraft:roblox_stud"
+    }
+  ],
+  "result": {
+    "id": "roblocraft:timebomb",
+    "count": 1
+  }
+}

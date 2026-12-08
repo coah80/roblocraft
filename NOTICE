@@ -1,0 +1,12 @@
+Roblocraft includes third-party software:
+
+- JavaMP3 1.0.1 (https://github.com/delthas/JavaMP3), MIT License, Copyright (c) 2017 delthas.
+  Full license text: src/main/resources/licenses/javamp3-MIT.txt
+
+- Luau (https://github.com/luau-lang/luau), MIT License, Copyright (c) 2019-2026 Roblox Corporation,
+  Copyright (c) 1994-2019 Lua.org, PUC-Rio. The Java port lives in com.roblocraft.luau.
+  Full license text: src/main/resources/licenses/luau-MIT.txt
+- Openize Drako, MIT License. Full license text: src/main/resources/licenses/openize-drako-MIT.txt
+- Airlift aircompressor 0.27 (https://github.com/airlift/aircompressor), Apache License 2.0,
+  Copyright Airlift and contributors. Shaded for Zstandard decompression of Roblox binary model chunks.
+  Full license text: src/main/resources/licenses/aircompressor-Apache-2.0.txt

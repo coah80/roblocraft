@@ -1,0 +1,10 @@
+local part = Instance.new("Part", workspace)
+part.Anchored = true
+part.Position = Vector3.new(0, 190, 0)
+local emitter = Instance.new("ParticleEmitter", part)
+emitter.Color = ColorSequence.new(Color3.new(1, 0, 0), Color3.new(0, 0, 1))
+emitter.Size = NumberSequence.new(2)
+emitter.Lifetime = NumberRange.new(1, 2)
+emitter.SpreadAngle = Vector2.new(45, 45)
+emitter:Emit(30)
+Instance.new("Fire", part)

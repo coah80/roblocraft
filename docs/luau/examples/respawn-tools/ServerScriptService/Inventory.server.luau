@@ -1,0 +1,7 @@
+game.Players.PlayerAdded:Connect(function(player)
+    player.CharacterAdded:Connect(function(character)
+        task.defer(function()
+            print(player.Name, character:FindFirstChildWhichIsA("Tool"))
+        end)
+    end)
+end)

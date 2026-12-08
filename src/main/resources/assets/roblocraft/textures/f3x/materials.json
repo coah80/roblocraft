@@ -1,0 +1,70 @@
+[
+  {
+    "material": "Wood",
+    "sha256": "284b28add6070b8491031fcf418896ec8887acfde4af7e3b938b4e356c7696d0"
+  },
+  {
+    "material": "WoodPlanks",
+    "sha256": "b3110140bcaa1c697c0e9726a2a05fdeb4135bfeb96f2e107128b0f278ee154b"
+  },
+  {
+    "material": "Brick",
+    "sha256": "319cde65b6336866ba1db5d19b67e0cabd0a5870384f9b9a3431264d05a62495"
+  },
+  {
+    "material": "Cobblestone",
+    "sha256": "d9ef8d83559c8903dfa56e515ed43019a46738cd5e5e24107fc01026a33ac0e6"
+  },
+  {
+    "material": "Concrete",
+    "sha256": "c025d9a75e31eb708e5c43847a0bfb5b47fa26e242b3688b77c23fe2d3dc38e9"
+  },
+  {
+    "material": "Metal",
+    "sha256": "14bee345bd3f6a15d5b6263118fa1426f5b58a2a431e628620af520863d51e72"
+  },
+  {
+    "material": "DiamondPlate",
+    "sha256": "4ba056bb0439992e7914c9a9b920df357a4112ab8d5313481861c14ea165d752"
+  },
+  {
+    "material": "Grass",
+    "sha256": "35769a729cc7dc2df8331b512821cac596efc38c8b195cf5f13f83e41f1ed1ed"
+  },
+  {
+    "material": "Ice",
+    "sha256": "8552dc6e0cb6d92005d531258fdb0648f943c720eafff55b51659ec80b7c3e3c"
+  },
+  {
+    "material": "Marble",
+    "sha256": "36c408a3b2d140acaf70cdb9a3ed0cd484c98f8f873e19531a5543d23e8d2178"
+  },
+  {
+    "material": "Granite",
+    "sha256": "01052db50f2c9ac2e81e81ebec19de37ec16036a5e582bc54326955036fb4c04"
+  },
+  {
+    "material": "Pebble",
+    "sha256": "26585c06623fde7c3600b561b38180c54f1a3eeefb94310dc44cde03647d154e"
+  },
+  {
+    "material": "Sand",
+    "sha256": "76847aa43ec867948545633f2f28375d9807747aaebbcedb01353d9c688a0e94"
+  },
+  {
+    "material": "Slate",
+    "sha256": "332d08b0b6f40ec33c02c722ededbe6191fa6d241412aa1b0a744c3bbd1b6bed"
+  },
+  {
+    "material": "Fabric",
+    "sha256": "3ce557fc68135d167e2c80b764e1f7c4ff4ff12089225bcc8d32c53b92476c16"
+  },
+  {
+    "material": "Foil",
+    "sha256": "8552dc6e0cb6d92005d531258fdb0648f943c720eafff55b51659ec80b7c3e3c"
+  },
+  {
+    "material": "CorrodedMetal",
+    "sha256": "dd54bda4d36db43b3d6362742452a3e701d7425860ccd14136ea64cee734da1e"
+  }
+]

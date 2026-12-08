@@ -1,0 +1,89 @@
+<roblox version="4">
+<Item class="Workspace" referent="RBX0">
+<Properties>
+<string name="Name">Workspace</string>
+<float name="Gravity">150</float>
+</Properties>
+<Item class="Folder" referent="RBX1">
+<Properties>
+<string name="Name">LobbyFlags</string>
+<BinaryString name="AttributesSerialize">AgAAAAQAAABSYW5rAgMAAABWSVAFAAAATGV2ZWwGAAAAAAAAHEA=</BinaryString>
+<BinaryString name="Tags">RGVtb1RhZwBGZWF0dXJlZA==</BinaryString>
+</Properties>
+</Item>
+<Item class="Model" referent="RBX2">
+<Properties>
+<string name="Name">DemoModel</string>
+</Properties>
+<Item class="Part" referent="RBX3">
+<Properties>
+<string name="Name">Ground</string>
+<Vector3 name="Position"><X>0</X><Y>1</Y><Z>0</Z></Vector3>
+<Vector3 name="Size"><X>8</X><Y>1</Y><Z>8</Z></Vector3>
+<Color3 name="Color"><R>0.2</R><G>0.6</G><B>0.4</B></Color3>
+<bool name="Anchored">true</bool>
+</Properties>
+</Item>
+<Item class="Script" referent="RBX4">
+<Properties>
+<string name="Name">ModelScript</string>
+<ProtectedString name="Source">print("import demo: model script ran")</ProtectedString>
+<bool name="Disabled">false</bool>
+<token name="RunContext">0</token>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="ServerScriptService" referent="RBX5">
+<Properties>
+<string name="Name">ServerScriptService</string>
+</Properties>
+<Item class="Script" referent="RBX6">
+<Properties>
+<string name="Name">Main</string>
+<ProtectedString name="Source">print("import demo: server script ran")</ProtectedString>
+<bool name="Disabled">false</bool>
+<token name="RunContext">1</token>
+</Properties>
+</Item>
+</Item>
+<Item class="ReplicatedStorage" referent="RBX7">
+<Properties>
+<string name="Name">ReplicatedStorage</string>
+</Properties>
+<Item class="ModuleScript" referent="RBX8">
+<Properties>
+<string name="Name">SharedConfig</string>
+<ProtectedString name="Source">return {greeting = "hello from imported module"}</ProtectedString>
+</Properties>
+</Item>
+</Item>
+<Item class="StarterGui" referent="RBX9">
+<Properties>
+<string name="Name">StarterGui</string>
+</Properties>
+<Item class="ScreenGui" referent="RBX10">
+<Properties>
+<string name="Name">HUD</string>
+</Properties>
+<Item class="LocalScript" referent="RBX11">
+<Properties>
+<string name="Name">Init</string>
+<ProtectedString name="Source">print("import demo: client script ran")</ProtectedString>
+<token name="RunContext">2</token>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="Lighting" referent="RBX12">
+<Properties>
+<string name="Name">Lighting</string>
+</Properties>
+<Item class="Folder" referent="RBX13">
+<Properties>
+<string name="Name">Environment</string>
+<BinaryString name="AttributesSerialize">AQAAAAcAAABTZXR0aW5nAgQAAABkdXNr</BinaryString>
+</Properties>
+</Item>
+</Item>
+</roblox>

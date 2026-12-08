@@ -1,0 +1,16 @@
+{
+  "vertex": "roblocraft:rbx_depth",
+  "fragment": "roblocraft:rbx_depth",
+  "attributes": [
+    "Position"
+  ],
+  "samplers": [
+    {
+      "name": "Sampler0"
+    },
+    {
+      "name": "Sampler1"
+    }
+  ],
+  "uniforms": []
+}

@@ -1,0 +1,17 @@
+local part = Instance.new("Part")
+part.Name = "Guide"
+part.Anchored = true
+part.Position = Vector3.new(0, 4, -6)
+part.Parent = workspace
+local dialog = Instance.new("Dialog", part)
+dialog.InitialPrompt = "What would you like to know?"
+dialog.GoodbyeDialog = "See you later"
+dialog.Purpose = Enum.DialogPurpose.Help
+dialog.Tone = Enum.DialogTone.Friendly
+local choice = Instance.new("DialogChoice", dialog)
+choice.UserDialog = "Where is the key?"
+choice.ResponseDialog = "Try the drawer beside the door."
+choice.GoodbyeDialog = "Thanks!"
+local nested = Instance.new("DialogChoice", choice)
+nested.UserDialog = "And the closet?"
+nested.ResponseDialog = "Hold E to hide inside."

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "roblocraft",
+  "version": "${version}",
+  "name": "Roblocraft",
+  "description": "Roblox 2016 movement, R6 avatars, gears, building tools and UI in Minecraft.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.roblocraft.Roblocraft"
+    ],
+    "client": [
+      "com.roblocraft.client.RoblocraftClient"
+    ],
+    "modmenu": [
+      "com.roblocraft.client.roblox.RobloxModMenu"
+    ]
+  },
+  "mixins": [
+    "roblocraft.mixins.json",
+    {
+      "config": "roblocraft.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "icon": "assets/roblocraft/icon.png",
+  "suggests": {
+    "modmenu": ">=11.0.3"
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": ">=0.116.17+1.21.1"
+  },
+  "authors": [
+    "coah"
+  ],
+  "contact": {
+    "homepage": "https://github.com/coah80/roblocraft",
+    "sources": "https://github.com/coah80/roblocraft"
+  },
+  "license": "MIT"
+}
