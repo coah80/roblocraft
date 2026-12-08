@@ -229,4 +229,4 @@ needs java 21
 
 ## credits
 
-not affiliated with roblox or mojang. roblox assets belong to roblox corporation. my code is MIT
+not affiliated with roblox or mojang. roblox assets belong to roblox corporation. my code is GPL-3.0
